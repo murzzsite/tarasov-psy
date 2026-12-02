@@ -1,15 +1,15 @@
 {
   "site": "https://tarasovpsy.ru",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "ssory-po-krugu-v-pare",
       "title": "Ссоры по кругу в паре: почему одни и те же конфликты повторяются и что с ними делать",
+      "url": "https://tarasovpsy.ru/blog/ssory-po-krugu-v-pare/",
       "date": "2026-12-02"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "pervaya-konsultaciya-psihologa-po-otnosheniyam",
       "title": "Первая консультация психолога по отношениям: как проходит и как подготовиться",
