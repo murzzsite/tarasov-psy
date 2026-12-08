@@ -1,17 +1,14 @@
 {
   "site": "https://tarasovpsy.ru",
   "updated": "2026-12-08",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "revnost-v-otnosheniyah-chto-delat",
-      "path": "articles/revnost-v-otnosheniyah-chto-delat.md",
       "title": "Ревность в отношениях: откуда берётся и что с ней делать",
-      "description": "Ревность в отношениях: как отличить тревогу от контроля, что стоит за проверками телефона, как говорить об этом с партнёром и когда идти к психологу.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://tarasovpsy.ru/blog/preview/077c29d0e82f/revnost-v-otnosheniyah-chto-delat/"
+      "date": "2026-12-09"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "ssory-po-krugu-v-pare",
