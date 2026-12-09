@@ -1,15 +1,15 @@
 {
   "site": "https://tarasovpsy.ru",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "revnost-v-otnosheniyah-chto-delat",
       "title": "Ревность в отношениях: откуда берётся и что с ней делать",
+      "url": "https://tarasovpsy.ru/blog/revnost-v-otnosheniyah-chto-delat/",
       "date": "2026-12-09"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "ssory-po-krugu-v-pare",
       "title": "Ссоры по кругу в паре: почему одни и те же конфликты повторяются и что с ними делать",
