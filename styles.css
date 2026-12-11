@@ -336,3 +336,12 @@ h3 { font-weight: 800; font-size: var(--step-body); line-height: 1.2; }
 .legal p, .legal li { margin-top: 10px; max-width: 70ch; }
 .legal a:not(.btn) { text-underline-offset: 3px; }
 .legal .todo { background: var(--accent-soft); padding: 0 .3em; border-radius: 6px; }
+
+/* consent-fix: галочка согласия не растягивается на всю ширину */
+.coupon__form .coupon__consent input[type=checkbox] { width: 22px; height: 22px; min-height: 0; padding: 0; border-radius: 4px; flex: none; appearance: auto; -webkit-appearance: checkbox; accent-color: var(--ink); }
+.coupon__consent span { min-width: 0; }
+/* кнопка записи на первом экране телефона */
+@media (max-width: 560px) {
+  .hero { padding-top: calc(60vw + 104px); }
+  .hero__stage { --d: 60vw; right: -8vw; }
+}

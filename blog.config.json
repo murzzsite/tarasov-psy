@@ -24,7 +24,9 @@
   "staticPages": [
     "/",
     "/privacy.html",
-    "/consent.html"
+    "/consent.html",
+    "/psiholog-pri-rasstavanii.html",
+    "/psiholog-po-otnosheniyam-onlajn.html"
   ],
   "indexNowKey": "9d6519b11ebd03ea783d390040b0d70b",
   "previewSecret": "e6f9a90b6e2c2bd0",
