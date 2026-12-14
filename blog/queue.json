@@ -1,33 +1,24 @@
 {
   "site": "https://tarasovpsy.ru",
   "updated": "2026-12-14",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "kak-perezhit-rasstavanie",
-      "path": "articles/kak-perezhit-rasstavanie.md",
       "title": "Как пережить расставание: что делать в первые недели",
-      "description": "Что помогает в первые недели после разрыва: сон, границы общения, поддержка. Когда тяжело настолько, что пора прийти к психологу или врачу.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://tarasovpsy.ru/blog/preview/cb8c0f94a2d5/kak-perezhit-rasstavanie/"
+      "date": "2026-12-16"
     },
     {
       "slug": "molchanie-i-holod-v-pare",
-      "path": "articles/molchanie-i-holod-v-pare.md",
       "title": "Между вами стена: что делать, когда в паре поселились холод и молчание",
-      "description": "Почему партнёры замолкают, чем пауза отличается от наказания молчанием, как начать разговор и когда стоит прийти к психологу по отношениям.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://tarasovpsy.ru/blog/preview/831ea5ec6d4f/molchanie-i-holod-v-pare/"
+      "date": "2026-12-23"
     },
     {
       "slug": "strah-blizosti-v-otnosheniyah",
-      "path": "articles/strah-blizosti-v-otnosheniyah.md",
       "title": "Страх близости в отношениях: почему хочется отступить, когда всё хорошо",
-      "description": "Как проявляется страх сблизиться или потерять, откуда он берётся и что можно сделать самим и вместе с психологом, не подгоняя себя и партнёра.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://tarasovpsy.ru/blog/preview/069fcafabcdc/strah-blizosti-v-otnosheniyah/"
+      "date": "2026-12-30"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "revnost-v-otnosheniyah-chto-delat",
