@@ -1,13 +1,8 @@
 {
   "site": "https://tarasovpsy.ru",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "kak-perezhit-rasstavanie",
-      "title": "Как пережить расставание: что делать в первые недели",
-      "date": "2026-12-16"
-    },
     {
       "slug": "molchanie-i-holod-v-pare",
       "title": "Между вами стена: что делать, когда в паре поселились холод и молчание",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "kak-perezhit-rasstavanie",
+      "title": "Как пережить расставание: что делать в первые недели",
+      "url": "https://tarasovpsy.ru/blog/kak-perezhit-rasstavanie/",
+      "date": "2026-12-16"
+    },
     {
       "slug": "revnost-v-otnosheniyah-chto-delat",
       "title": "Ревность в отношениях: откуда берётся и что с ней делать",
