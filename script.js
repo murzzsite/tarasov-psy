@@ -322,11 +322,23 @@
       setTimeout(() => { label.textContent = orig; }, 2400);
       return;
     }
+    if (!payload.contactMethod) {
+      label.textContent = 'Выберите способ связи';
+      form.elements.contactMethod.focus();
+      setTimeout(() => { label.textContent = orig; }, 2400);
+      return;
+    }
+    if (payload.contactMethod === 'Звонок по телефону' && payload.contact.replace(/\D/g, '').length < 10) {
+      label.textContent = 'Укажите номер телефона';
+      form.elements.contact.focus();
+      setTimeout(() => { label.textContent = orig; }, 2400);
+      return;
+    }
     const send = {
       name: payload.name,
       phone: payload.contact,
       format: payload.format,
-      comment: payload.comment || ''
+      comment: ['Способ связи: ' + payload.contactMethod, payload.comment].filter(Boolean).join('\n')
     };
     btn.disabled = true;
     label.textContent = 'Отправляем…';
@@ -337,7 +349,7 @@
         body: JSON.stringify(send)
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
-      label.textContent = 'Заявка отправлена, я напишу вам';
+      label.textContent = 'Заявка отправлена';
       form.reset();
     } catch (err) {
       console.error(err);

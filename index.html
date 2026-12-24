@@ -259,7 +259,7 @@
   <div class="coupon" data-reveal="pop">
     <div class="coupon__l">
       <h2>Запись на консультацию</h2>
-      <p>Оставьте контакт, и я напишу вам, чтобы согласовать время встречи.</p>
+      <p>Оставьте контакт и выберите, как с вами связаться, чтобы согласовать время встречи.</p>
     </div>
     <span class="coupon__perf" aria-hidden="true"></span>
     <form class="coupon__form" id="leadForm" novalidate>
@@ -268,6 +268,12 @@
       <input id="fName" name="name" type="text" placeholder="Как вас зовут" autocomplete="name" required>
       <label class="vh" for="fContact">Телефон или Telegram</label>
       <input id="fContact" name="contact" type="text" placeholder="Телефон или Telegram" autocomplete="tel" required>
+      <label class="vh" for="fContactMethod">Удобный способ связи</label>
+      <select id="fContactMethod" name="contactMethod" required>
+        <option value="" selected disabled>Как с вами связаться?</option>
+        <option value="Сообщение в мессенджере">Написать в мессенджере</option>
+        <option value="Звонок по телефону">Позвонить по телефону</option>
+      </select>
       <label class="vh" for="fFormat">Формат</label>
       <select id="fFormat" name="format">
         <option value="Пока не знаю">Формат пока не выбран</option>
@@ -338,7 +344,7 @@
   <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M21.5 3.6 2.9 10.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8L22.9 5c.3-1.2-.4-1.8-1.4-1.4ZM9 13.3l9.5-6c.4-.3.9-.1.5.2l-7.9 7.1-.3 3.3L9 13.3Z"/></svg>
 </a>
 
-<script src="script.js"></script>
+<script src="script.js?v=contact-method"></script>
 
 <script src="analytics-consent.js" defer data-metrika data-hit></script>
 </body>
