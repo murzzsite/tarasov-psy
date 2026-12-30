@@ -2,6 +2,28 @@
   // ===== CONFIG =====
   const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/J46K5M6HKV';
 
+  // Only attribute a lead to one of this site's published checklist links.
+  // Do not forward visitor-supplied query strings or store identifiers.
+  function tagChecklistLead(lead) {
+    const params = new URLSearchParams(location.search);
+    const one = key => params.getAll(key).length === 1 ? params.get(key) : '';
+    if (one('utm_campaign') !== 'start27') return;
+    const labels = new Map([
+      ["max_1/channel", "MAX · Психология без сладкой глазури"],
+      ["max_2/channel", "MAX · Смыслы жизни / Психология между строк"],
+      ["max_3/channel", "MAX · ПСИХОЛОГИЯ · СЕМЬЯ · ЛЮБОВЬ"],
+      ["max_4/channel", "MAX · Будет лучше. Психология и саморазвитие"],
+      ["qr/offline", "QR-код"],
+      ["vk/post", "ВКонтакте"],
+      ["partner/referral", "Партнёр"],
+      ["maps/profile", "Карты"],
+      ["message/reply", "Личное сообщение"],
+      ["checklist/referral", "Памятка без метки площадки"]
+    ]);
+    const channel = labels.get(one('utm_source') + '/' + one('utm_medium'));
+    if (channel) lead['Метка источника'] = channel;
+  }
+
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   const $ = (s, r = document) => r.querySelector(s);
@@ -343,6 +365,7 @@
     btn.disabled = true;
     label.textContent = 'Отправляем…';
     try {
+      tagChecklistLead(send);
       const resp = await fetch(LEAD_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
