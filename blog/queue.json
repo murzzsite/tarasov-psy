@@ -1,20 +1,21 @@
 {
   "site": "https://tarasovpsy.ru",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "awaiting": [],
   "scheduled": [
     {
       "slug": "kak-obgovorit-dengi-v-pare",
       "title": "Как обсуждать деньги в паре: вопросы перед разговором",
       "date": "2027-01-06"
-    },
-    {
-      "slug": "strah-blizosti-v-otnosheniyah",
-      "title": "Страх близости в отношениях: почему хочется отступить, когда всё хорошо",
-      "date": "2026-12-30"
     }
   ],
   "published": [
+    {
+      "slug": "strah-blizosti-v-otnosheniyah",
+      "title": "Страх близости в отношениях: почему хочется отступить, когда всё хорошо",
+      "url": "https://tarasovpsy.ru/blog/strah-blizosti-v-otnosheniyah/",
+      "date": "2026-12-30"
+    },
     {
       "slug": "molchanie-i-holod-v-pare",
       "title": "Между вами стена: что делать, когда в паре поселились холод и молчание",
